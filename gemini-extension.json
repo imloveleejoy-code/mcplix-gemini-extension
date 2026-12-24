@@ -1,0 +1,68 @@
+{
+  "name": "mcplix-gemini-extension",
+  "version": "1.0.0",
+  "description": "MCPlix — 10 free deterministic QA, SEO, commerce, kitchen and woodworking MCP servers (36 tools) for Gemini CLI. No API key, 3 free calls a day on every tool.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "mcplix-completion-receipt-qa": {
+      "httpUrl": "https://completion-receipt-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Pre-release image & asset QA with a 100-point deterministic receipt. Tools: audit_single_asset, audit_asset_bundle"
+    },
+    "mcplix-roblox-glb-spec-qa": {
+      "httpUrl": "https://roblox-glb-qa-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Validates any .glb against documented Roblox UGC & prop specs in ~3 ms. Tools: validate_roblox_glb, validate_roblox_glb_batch"
+    },
+    "mcplix-web-seo-a11y": {
+      "httpUrl": "https://web-seo-a11y-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Zero-browser audit for any public URL: SEO meta, Open Graph, WCAG contrast, broken links. Tools: audit_web_page, check_color_contrast"
+    },
+    "mcplix-youtube-hook-analyzer": {
+      "httpUrl": "https://youtube-transcript-hook-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Transcript + first-3-second hook analysis for any YouTube video or Short, as structured JSON. Tools: extract_transcript_hook, extract_transcript_batch"
+    },
+    "mcplix-global-size-converter": {
+      "httpUrl": "https://global-size-converter-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Source-cited clothing, shoe, ring, belt, hat and pet size conversions across 11 tables. Tools: convert_single_size, convert_size_chart_bundle, list_supported_categories"
+    },
+    "mcplix-tastefullyjoy-kitchen": {
+      "httpUrl": "https://tastefullyjoy-kitchen-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Deterministic kitchen calculator: non-linear recipe scaling, 5-country cups, appliances, allergens and kimchi salt %. Tools: scale_recipe, convert_cooking_unit, convert_appliance, decode_allergens, calc_kimchi_salt"
+    },
+    "mcplix-invoice-receipt-qa": {
+      "httpUrl": "https://invoice-receipt-qa-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Deterministic invoice & receipt QA: Decimal-exact math audit, duplicate charges, fraud screening, field normalization and margin. Tools: audit_invoice_math, detect_duplicate_charges, screen_invoice_fraud, normalize_financial_fields, calc_margin_breakeven"
+    },
+    "mcplix-cs-review-qa": {
+      "httpUrl": "https://cs-review-qa-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Deterministic CS reply & review QA: PII, refund promises, spam signals, refund policy, redaction and tone. Tools: audit_cs_reply, detect_spam_review, check_refund_eligibility, redact_pii, check_tone_brand"
+    },
+    "mcplix-roblox-ugc-policy": {
+      "httpUrl": "https://roblox-ugc-policy-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Deterministic Roblox UGC pre-upload policy QA: metadata, attachment names, texture policy, rejection triage and Robux net. Tools: audit_ugc_metadata, validate_attachment_category, check_texture_policy, triage_ugc_rejection, calc_ugc_robux_net"
+    },
+    "mcplix-grain-woodworking": {
+      "httpUrl": "https://grain-woodworking-mcp.onrender.com/mcp",
+      "timeout": 90000,
+      "trust": false,
+      "description": "Deterministic woodworking calculator: lumber sizes, board feet, wood glossary, screw/pilot sizes and sandpaper grit. Tools: convert_wood_length, calc_board_feet, lookup_lumber_size, lookup_wood_term, convert_hardware_grit"
+    }
+  }
+}
